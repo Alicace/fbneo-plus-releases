@@ -70,13 +70,13 @@
 
 ---
 
-## ✨ v1.5.6 新版亮点
+## ✨ v1.5.7 新版亮点
 
-- ⚡ **局域网 HTTP 极速秒开引擎**：攻克非 HTTPS 局域网（如 `http://192.168.x.x:5666`）无 CacheStorage 的行业痛点，构建 **L1 内存 `WebAssembly.Module` 复用 + L2 `IndexedDB` 预解压持久化 + L3 空闲后台预热** 三级引擎，彻底绕过 8MB 核心重复下载与耗时 5~6 秒的 7z 解压，二次进入游戏仅需毫秒级准备。
-- 🧩 **29 种基板 BIOS 智能引擎 & 一键导入面板**：全面覆盖 `pgm.zip`（三国战纪/西游释厄传）、`neogeo.zip`（拳皇/合金弹头）、`qsound.zip`、`skns.zip`、`cchip.zip`、`decocass.zip` 等 29 种街机基板及 PS1/FDS/PCE-CD/GBA/Sega-CD 家用机 BIOS，自动检索 `bios/`、`BIOS/`、`fbneo/`、`system/fbneo/` 等常见目录，并支持在「🧩 基板 BIOS 管理」面板中一键导入。
-- 🎛️ **移动端虚拟按键自由编辑模式**：支持竖屏与横屏独立配置，手指自由拖动方向盘/动作键/功能键位置、拖拽手柄实时缩放大小（`0.65x ~ 1.8x`）、调节透明度并一键重置默认，布局自动持久化至 NAS 服务端。
-- 🔇 **显式「⏹ 关闭游戏」与零僵尸音频**：硬销毁模拟器核心并彻底关闭所有 `AudioContext`，进入游戏自动暂停后台刮削、退出游戏自动恢复；修复 MAME 2003-Plus 核心切换与非标准 ROM 智能诊断提示。
-- 🔔 **GitHub 新版本自动检测提醒**：顶栏版本徽章自动静默比对最新 Release，有新版本时脉冲高亮提示并一键直达更新日志与 `.fpk` 安装包下载。
+- ⚙️ **全新「核心管理」中心 & 在线扩展核心下载**：内置 15 核心外新增 14 款官方在线扩展核心（`MAME 2003`、`Nestopia`、`Gambatte`、`DeSmuME`、`ParaLLEl N64`、`Yabause` 等）一键下载至 `share/cores/` 持久保存，并支持本地上传或从飞牛 NAS 手动导入自定义核心；严格执行 **核心 ID + SHA-256 双重去重拦截（HTTP 409）** 与内置核心卸载保护。
+- 🧪 **全库万款 ROM 兼容性并发体检 & 一键修复**：内置多线程体检引擎，秒级排查全库街机与家用机 ROM 的缺失 BIOS、缺失父包、压缩包异常及不兼容 FBNeo 的 ROM，并支持「⚡ 一键批量切换推荐核心」（如自动切至 `MAME 2003-Plus`）后自动复检归零。
+- 🧩 **基板 BIOS 管理再升级**：状态文案全面去歧义（`✅ 已就绪` / `❌ 缺失（必需）` / `⚪ 未安装（按需）`），新增「🔍 扫描 NAS 补全」自动归集各目录散落 BIOS 至 `share/bios/`，支持「⚡ 一键刮削缺失 BIOS」（内置开源清洁室 BIOS 及自定义镜像源），并修复街机 `biosUrl` 补齐 `.zip` 后缀。
+- ⚡ **局域网 HTTP 极速秒开引擎**：攻克非 HTTPS 局域网无 CacheStorage 痛点，**L1 内存 `WebAssembly.Module` + L2 `IndexedDB` 预解压 + L3 空闲预热** 三级引擎彻底跳过重复下载与 7z 解压；升级飞牛应用中心链接式 `manifest` 与设置页推荐生态。
+- 🎛️ **移动端虚拟按键自由编辑 & 全端适配**：支持竖屏/横屏独立拖动定位、拖拽缩放与透明度调节；顶栏版本徽章自动感知 GitHub 新版并一键直达更新。
 
 ---
 
@@ -170,7 +170,7 @@
 ## 📦 安装、升级与卸载指南
 
 ### 1. 全新安装
-1. 前往 [**Releases 页面**](https://github.com/Alicace/fbneo-plus-releases/releases/latest) 下载最新版 `fbneo-plus-1.5.6-linux-amd64.fpk`（支持通过同目录 `.sha256` 校验文件完整性）。
+1. 前往 [**Releases 页面**](https://github.com/Alicace/fbneo-plus-releases/releases/latest) 下载最新版 `fbneo-plus-1.5.7-linux-amd64.fpk`（支持通过同目录 `.sha256` 校验文件完整性）。
 2. 登录飞牛 OS → 打开 **应用中心** → 点击右上角 **手动安装** → 上传 `.fpk` 安装包。
 3. 安装后自动创建共享目录 `fbneo-plus/`（含 `roms`、`bios`、`saves`、`ips`、`previews`、`dats`），可直接拷贝 ROM 或在应用内点击 **「+ 添加游戏」** 授权 NAS 已有目录。
 
