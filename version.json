@@ -1,0 +1,9 @@
+{
+  "version": "1.5.6",
+  "published_at": "2026-11-27",
+  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.6",
+  "release_notes": "FBNeo Plus v1.5.6：新增 HTTP/HTTPS 全兼容 IndexedDB 核心预解压秒开引擎与内存 WebAssembly.Module 复用；新增 29 种街机/家用机基板 BIOS 自动识别与「基板 BIOS 管理」一键导入面板；修复 MAME 2003-Plus 核心切换与退出僵尸音频，新增显式关闭游戏按钮、虚拟按键自由拖动/缩放编辑器及 GitHub 新版本自动检测提醒。",
+  "downloads": {
+    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.6/fbneo-plus-1.5.6-linux-amd64.fpk"
+  }
+}

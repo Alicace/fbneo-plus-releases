@@ -1,0 +1,45 @@
+第三方开源组件与模拟核心许可声明 (Third-Party Licenses)
+======================================================
+
+本应用的主体程序为私有闭源软件（详见 `LICENSE.txt`）。
+以下位于 `app/web/ejs/` 目录下的第三方模拟运行时与核心模块均以独立文件形式运行，
+版权归各自原作者与开源社区所有，并遵循其原始许可条款：
+
+1. EmulatorJS (v4.2.3)
+   - 项目主页: https://emulatorjs.org / https://github.com/EmulatorJS/EmulatorJS
+   - 许可协议: GNU General Public License v3.0 (GPL-3.0)
+
+2. FinalBurn Neo (`fbneo`) & FBAlpha 2012 (`fbalpha2012_cps1`, `fbalpha2012_cps2`)
+   - 项目主页: https://github.com/finalburnneo/FBNeo
+   - 许可协议: FBNeo License (非商业用途 / Non-Commercial)
+
+3. MAME 2003-Plus (`mame2003_plus`)
+   - 项目主页: https://github.com/libretro/mame2003-plus-libretro
+   - 许可协议: MAME License / GPL-2.0
+
+4. FCEUmm (`fceumm`) — FC / NES / FDS
+   - 许可协议: GPL-2.0
+
+5. Snes9x (`snes9x`) — SFC / SNES
+   - 许可协议: Snes9x License (非商业用途 / Non-Commercial)
+
+6. Genesis Plus GX (`genesis_plus_gx`) & PicoDrive (`picodrive`) — MD / SMS / GG / 32X
+   - 许可协议: Genesis Plus GX Non-Commercial License / MAME-like License
+
+7. mGBA (`mgba`) — GBA / GB / GBC
+   - 许可协议: Mozilla Public License 2.0 (MPL-2.0)
+
+8. PCSX ReARMed (`pcsx_rearmed`) — PlayStation 1
+   - 许可协议: GPL-2.0
+
+9. melonDS (`melonds`) — Nintendo DS
+   - 许可协议: GPL-3.0
+
+10. Mupen64Plus-Next (`mupen64plus_next`) — Nintendo 64
+    - 许可协议: GPL-2.0
+
+11. Beetle PCE / NeoPop / WonderSwan (`mednafen_pce`, `mednafen_ngp`, `mednafen_wswan`)
+    - 许可协议: GPL-2.0
+
+12. 封面图库来源（仅在线刮削时按需请求）
+    - Libretro Thumbnails (https://github.com/libretro-thumbnails)
