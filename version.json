@@ -1,9 +1,9 @@
 {
-  "version": "1.5.7",
-  "published_at": "2026-11-27",
-  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.7",
-  "release_notes": "FBNeo Plus v1.5.7：全新「核心管理」支持在线下载扩展核心及本地/NAS 手动导入（严格 ID+SHA-256 防重）；升级「基板 BIOS 管理」支持 NAS 扫描补全、一键刮削缺失 BIOS 与全库 9,000+ ROM 并发兼容性体检及一键批量切换推荐核心；修复街机 biosUrl 后缀问题并升级飞牛应用中心链接式 manifest 与设置页更新体验。",
+  "version": "1.5.8",
+  "published_at": "2026-11-29",
+  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.8",
+  "release_notes": "FBNeo Plus v1.5.8：全面升级按游戏独立金手指（支持 FBNeo 原生 .ini 实时开关、RetroArch .cht 自由作弊码、在线一键匹配与本地导入，全端四入口直达）；新增内置 SMB2/3 与 WebDAV 远程挂载（直连 Unraid/群晖共享与 Alist/OpenList 网盘 + 自动识别飞牛远程挂载目录）；兼容旧版 Kawaks/MAME 0.78 Neo Geo BIOS 与 64KB ng-lo 自动补全，修复多款经典游戏缺父包误报并支持自定义父包镜像补齐；全面修复手机端溢出与列表挤压，重构 BIOS/体检双标签、目录卡片与精简通知系统，并修复街机 BIOS 挂载与全 15 核心体验。",
   "downloads": {
-    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.7/fbneo-plus-1.5.7-linux-amd64.fpk"
+    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.8/fbneo-plus-1.5.8-linux-amd64.fpk"
   }
 }
