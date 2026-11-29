@@ -1,9 +1,9 @@
 {
-  "version": "1.5.8",
+  "version": "1.5.10",
   "published_at": "2026-11-29",
-  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.8",
-  "release_notes": "FBNeo Plus v1.5.8：全面升级按游戏独立金手指（支持 FBNeo 原生 .ini 实时开关、RetroArch .cht 自由作弊码、在线一键匹配与本地导入，全端四入口直达）；新增内置 SMB2/3 与 WebDAV 远程挂载（直连 Unraid/群晖共享与 Alist/OpenList 网盘 + 自动识别飞牛远程挂载目录）；兼容旧版 Kawaks/MAME 0.78 Neo Geo BIOS 与 64KB ng-lo 自动补全，修复多款经典游戏缺父包误报并支持自定义父包镜像补齐；全面修复手机端溢出与列表挤压，重构 BIOS/体检双标签、目录卡片与精简通知系统，并修复街机 BIOS 挂载与全 15 核心体验。",
+  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.10",
+  "release_notes": "FBNeo Plus v1.5.10：更改核心按平台过滤、首帧就绪与卡死监控逻辑；新增 FinalBurn Neo 完整包自动识别、GB18030 中文标题、本地封面/金手指和街机采样包挂载；修复部分游戏黑屏但有声、Neo Geo 过渡帧绿屏、0 FPS 假运行、PGM BIOS CRC 与 Neo Geo 核心/BIOS 不匹配等问题。",
   "downloads": {
-    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.8/fbneo-plus-1.5.8-linux-amd64.fpk"
+    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.10/fbneo-plus-1.5.10-linux-amd64.fpk"
   }
 }
