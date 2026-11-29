@@ -1,9 +1,9 @@
 {
-  "version": "1.5.10",
+  "version": "1.5.11",
   "published_at": "2026-11-29",
-  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.10",
-  "release_notes": "FBNeo Plus v1.5.10：更改核心按平台过滤、首帧就绪与卡死监控逻辑；新增 FinalBurn Neo 完整包自动识别、GB18030 中文标题、本地封面/金手指和街机采样包挂载；修复部分游戏黑屏但有声、Neo Geo 过渡帧绿屏、0 FPS 假运行、PGM BIOS CRC 与 Neo Geo 核心/BIOS 不匹配等问题。",
+  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.11",
+  "release_notes": "FBNeo Plus v1.5.11：修复部分浏览器/WebGL 环境下启动遮罩不消失、游戏有声音但看不到画面的问题；首帧检测增加真实画布回读与超时兜底；修复兼容性体检异常数量被截断为 1000、分类切换不准确以及无明确目标核心仍显示一键切换的问题。",
   "downloads": {
-    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.10/fbneo-plus-1.5.10-linux-amd64.fpk"
+    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.11/fbneo-plus-1.5.11-linux-amd64.fpk"
   }
 }
