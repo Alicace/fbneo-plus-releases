@@ -70,13 +70,12 @@
 
 ---
 
-## ✨ v1.5.11 新版亮点
+## ✨ v1.5.12 新版亮点
 
-- 🖥️ **WebGL 黑屏兜底修复**：首帧检测增加真实画布回读；部分浏览器核心截图接口持续返回黑图时，不再永久卡在启动遮罩。
-- ⏱️ **启动超时保护**：核心已运行且帧数持续推进，但像素探测异常超过 35 秒时自动结束加载态，避免音频正常却看不到游戏。
-- 📊 **兼容性体检计数修复**：异常明细不再截断为 1000 条，页面总数使用真实分类汇总，标签数量与全库结果一致。
-- 🔀 **分类切换与批量操作修复**：全部异常、缺 BIOS、缺父包、建议切核心和 ROM 集待核对分类可正确切换。
-- 🛑 **移除无效自动切换**：没有明确目标核心的 ROM 不再显示“一键切换推荐核心”，改标为「ROM 集待核对」。
+- 🖥️ **根治 WebGL 黑屏但有声音**：默认采用原生点阵渲染（`none`）并为老版本升级提供一次性自动平滑迁移；按 RetroArch GLSL ES 标准重写 `bicubic.glsl` 并防除零 NaN，消除启动重复编译着色器，内置黑屏自动降级恢复与 `webglcontextlost` 保护。
+- 🔊 **修复 30 FPS 帧率断崖与音频卡顿**：重构 RetroArch 配置去重与 `48kHz / 96ms` 动态音频速率同步（关闭阻塞型 VSync、启用 FBNeo `Auto` 跳帧与 2 点线性插补），移除启动阶段高频截图轮询阻塞，三国战纪等 PGM 大型街机稳跑 60 FPS。
+- ✨ **按游戏独立金手指 & 内置 SMB/WebDAV 远程挂载**：支持 FBNeo 原生 `.ini` + RetroArch `.cht` 双引擎金手指与在线匹配；原生直连 Unraid / 群晖 SMB2/3 与 Alist / OpenList 网盘 WebDAV，按需拉取本地 LRU 缓存。
+- 🕹️ **全 15 核心离线内置 & 旧版 Kawaks/MAME 自动适配**：支持旧版 Kawaks `neogeo.zip` 自动识别与一键切 `MAME 2003-Plus`、PS1 `.cue` 自动路由、全库 ROM 并发体检与手机端 390px 全弹窗零溢出。
 
 ---
 
@@ -170,7 +169,7 @@
 ## 📦 安装、升级与卸载指南
 
 ### 1. 全新安装
-1. 前往 [**Releases 页面**](https://github.com/Alicace/fbneo-plus-releases/releases/latest) 下载最新版 `fbneo-plus-1.5.11-linux-amd64.fpk`（支持通过同目录 `.sha256` 校验文件完整性）。
+1. 前往 [**Releases 页面**](https://github.com/Alicace/fbneo-plus-releases/releases/latest) 下载最新版 `fbneo-plus-1.5.12-linux-amd64.fpk`（支持通过同目录 `.sha256` 校验文件完整性）。
 2. 登录飞牛 OS → 打开 **应用中心** → 点击右上角 **手动安装** → 上传 `.fpk` 安装包。
 3. 安装后自动创建共享目录 `fbneo-plus/`（含 `roms`、`bios`、`saves`、`ips`、`previews`、`dats`），可直接拷贝 ROM 或在应用内点击 **「+ 添加游戏」** 授权 NAS 已有目录。
 

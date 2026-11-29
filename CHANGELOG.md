@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.5.12 (2026-11-29)
+
+### 修复
+
+- **根治 WebGL 黑屏但有声音**：修复 `bicubic.glsl` 着色器非标准 GLSL ES 写法与潜在除零 NaN；默认滤镜切换为原生点阵渲染（`none`），并为老版本用户提供一次性自动迁移；新增 `appliedShaderKey` 去重避免重复编译着色器，并加入 CPU 帧缓冲 vs WebGL 可见画布自动对比降级自愈与 `webglcontextlost` 恢复保护。
+- **彻底解决 30 FPS 掉帧与音频一卡一卡**：封装 `getRetroArchCfg` 配置去重（消除冲突重复键），统一 `audio_out_rate = 48000`、`audio_latency = 96`、`audio_sync = true`、`audio_rate_control_delta = 0.015` 及 `video_vsync = false`；FBNeo 核心默认开启 `Auto` 跳帧与 2 点线性音频插补，移除启动期 650ms 高频截图轮询阻塞，显著提升三国战纪等 PGM/大型街机帧率与音画流畅度。
+
 ## v1.5.11 (2026-11-29)
 
 ### 更改
