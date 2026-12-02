@@ -1,9 +1,9 @@
 {
-  "version": "1.5.15",
+  "version": "1.5.16",
   "published_at": "2026-12-02",
-  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.15",
-  "release_notes": "FBNeo Plus v1.5.15：面向 3 万+ ROM 超大游戏库全面提速与深度体验升级。前端预索引 + 筛选结果缓存实现按经典程度排序与翻页毫秒级响应；新增全库 9 大游戏类型筛选（格斗/动作闯关/飞行射击/横版射击/RPG/体育竞速/益智/策略）与入库后台自动红绿灯兼容性体检；修复 FDS 磁碟机 BIOS 体检误报与一键切换核心实时计数更新，新增 ZX Spectrum (fuse) 与 Atari 5200 在线核心一键安装解锁畅玩；重构移动端触屏独立组合键胶囊条完整显示全部智能必杀键（告别裁切与 6 键上限）；修复纯绿 BIOS 测试帧误存封面问题，全面精修浅色/深色主题视觉与内存生命周期。",
+  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.16",
+  "release_notes": "FBNeo Plus v1.5.16：新增浏览器 IndexedDB 本地游戏库缓存与轻量元信息校验（3 万+ ROM 二次打开 <80ms 瞬时呈现实体封面墙，彻底告别每次打开转圈加载，并启用 gzip 8 倍传输压缩）；升级 FBNeo 核心至 2026 新版新增支持《风云四合一》等 340+ 街机驱动；打通全 17 个家用机/掌机子目录前缀识别与 ROM 索引自动升级，中文化名称库扩充至 32,000+，自动发现 12,700+ 本地高清封面与在线补全，一口气释放 3,900+ 误标红色游戏；重构按游戏类型差异化的智能组合宏，消除 FC/NES 触屏连发键重复与全局覆盖误触，并修复应用中心简介截断与体检标签计数问题。",
   "downloads": {
-    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.15/fbneo-plus-1.5.15-linux-amd64.fpk"
+    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.16/fbneo-plus-1.5.16-linux-amd64.fpk"
   }
 }

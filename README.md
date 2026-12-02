@@ -70,7 +70,7 @@
 
 ---
 
-## ✨ v1.5.15 新版亮点
+## ✨ v1.5.16 新版亮点
 
 - ⚡ **3 万+ ROM 超大库极速排序与毫秒翻页**：前端单次预索引 + 筛选结果记忆化缓存，30,000+ ROM 按经典程度排序仅需十余毫秒，翻页 `<1ms` 丝滑流畅。
 - 🏷️ **全库 9 大游戏类型筛选 & 后台自动红绿灯体检**：支持格斗 / 动作闯关 / 飞行射击 / 横版射击 / RPG / 体育 / 益智 / 策略筛选；入库扫描后自动后台体检，无需手动点击。
@@ -170,7 +170,7 @@
 ## 📦 安装、升级与卸载指南
 
 ### 1. 全新安装
-1. 前往 [**Releases 页面**](https://github.com/Alicace/fbneo-plus-releases/releases/latest) 下载最新版 `fbneo-plus-1.5.15-linux-amd64.fpk`（支持通过同目录 `.sha256` 校验文件完整性）。
+1. 前往 [**Releases 页面**](https://github.com/Alicace/fbneo-plus-releases/releases/latest) 下载最新版 `fbneo-plus-1.5.16-linux-amd64.fpk`（支持通过同目录 `.sha256` 校验文件完整性）。
 2. 登录飞牛 OS → 打开 **应用中心** → 点击右上角 **手动安装** → 上传 `.fpk` 安装包。
 3. 安装后自动创建共享目录 `fbneo-plus/`（含 `roms`、`bios`、`saves`、`ips`、`previews`、`dats`），可直接拷贝 ROM 或在应用内点击 **「+ 添加游戏」** 授权 NAS 已有目录。
 
