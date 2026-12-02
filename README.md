@@ -70,12 +70,13 @@
 
 ---
 
-## ✨ v1.5.12 新版亮点
+## ✨ v1.5.14 新版亮点
 
-- 🖥️ **根治 WebGL 黑屏但有声音**：默认采用原生点阵渲染（`none`）并为老版本升级提供一次性自动平滑迁移；按 RetroArch GLSL ES 标准重写 `bicubic.glsl` 并防除零 NaN，消除启动重复编译着色器，内置黑屏自动降级恢复与 `webglcontextlost` 保护。
-- 🔊 **修复 30 FPS 帧率断崖与音频卡顿**：重构 RetroArch 配置去重与 `48kHz / 96ms` 动态音频速率同步（关闭阻塞型 VSync、启用 FBNeo `Auto` 跳帧与 2 点线性插补），移除启动阶段高频截图轮询阻塞，三国战纪等 PGM 大型街机稳跑 60 FPS。
-- ✨ **按游戏独立金手指 & 内置 SMB/WebDAV 远程挂载**：支持 FBNeo 原生 `.ini` + RetroArch `.cht` 双引擎金手指与在线匹配；原生直连 Unraid / 群晖 SMB2/3 与 Alist / OpenList 网盘 WebDAV，按需拉取本地 LRU 缓存。
-- 🕹️ **全 15 核心离线内置 & 旧版 Kawaks/MAME 自动适配**：支持旧版 Kawaks `neogeo.zip` 自动识别与一键切 `MAME 2003-Plus`、PS1 `.cue` 自动路由、全库 ROM 并发体检与手机端 390px 全弹窗零溢出。
+- 🧠 **通用 4 核 13,179 款街机 CRC32 智能路由**：零硬编码自动识别 Kawaks / MAME / FBNeo 旧版 ROM 并自动映射规范驱动名或切换最佳核心（`Kof97/98`、`Progear`、`雷电`、`双截龙`、`最后忍道` 等即点即玩），同时支持 GBA/MD/FDS 子目录识别与 FDS `disksys.rom` 自动解包挂载。
+- ⚡ **字节级实时加载进度条 & 120MB 内存缓存秒开**：大体积街机 ROM 加载全程实时展示百分比、已传输大小与 MB/s 速率，二次进入直接命中内存缓存秒级开玩。
+- 🚦 **红绿灯 3 级兼容性体检、经典度排序 & 无损移出恢复**：封面墙与列表视图直观呈现 `🟢 畅玩 / 🟡 切核可玩 / 🔴 不兼容` 徽章，支持按经典程度/字母排序与一键无损移出红色不兼容项（绝不删硬盘文件，随时可在目录管理恢复）。
+- 🎮 **141 款经典系列智能操控预设 & 三端统一组合宏**：键盘/手柄/触屏三端统一组合宏与独立连发（不污染普通单键蓄力），触屏支持智能隐藏多余按键、单键隐藏/恢复与拖动微调。
+- 📦 **安装包瘦身 ~20% + Ed25519 完整性签名**：`.fpk` 瘦身至 ~36 MB，彻底消除切核监听泄漏掉帧，全端 0 溢出流畅体验。
 
 ---
 
@@ -169,7 +170,7 @@
 ## 📦 安装、升级与卸载指南
 
 ### 1. 全新安装
-1. 前往 [**Releases 页面**](https://github.com/Alicace/fbneo-plus-releases/releases/latest) 下载最新版 `fbneo-plus-1.5.12-linux-amd64.fpk`（支持通过同目录 `.sha256` 校验文件完整性）。
+1. 前往 [**Releases 页面**](https://github.com/Alicace/fbneo-plus-releases/releases/latest) 下载最新版 `fbneo-plus-1.5.14-linux-amd64.fpk`（支持通过同目录 `.sha256` 校验文件完整性）。
 2. 登录飞牛 OS → 打开 **应用中心** → 点击右上角 **手动安装** → 上传 `.fpk` 安装包。
 3. 安装后自动创建共享目录 `fbneo-plus/`（含 `roms`、`bios`、`saves`、`ips`、`previews`、`dats`），可直接拷贝 ROM 或在应用内点击 **「+ 添加游戏」** 授权 NAS 已有目录。
 

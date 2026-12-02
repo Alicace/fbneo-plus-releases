@@ -1,9 +1,9 @@
 {
-  "version": "1.5.12",
-  "published_at": "2026-11-29",
-  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.12",
-  "release_notes": "FBNeo Plus v1.5.12：根治部分浏览器/WebGL 环境下游戏有声音但黑屏与 30 FPS 声音卡顿问题。默认切换为原生点阵渲染并修复 Bicubic 着色器 GLSL ES 规范与异常自动降级恢复；重构 RetroArch 配置去重与 48kHz/96ms 音频动态速率同步（关闭阻塞型 VSync、启用 FBNeo Auto 跳帧与 2 点线性插补），并移除启动阶段高频截图轮询阻塞，显著提升三国战纪等 PGM/大型街机游戏帧率与音频流畅度。",
+  "version": "1.5.14",
+  "published_at": "2026-12-02",
+  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.14",
+  "release_notes": "FBNeo Plus v1.5.14：内置 4 核 13,179 款街机通用 CRC32 智能路由引擎，零硬编码自动识别匹配 FBNeo / CPS-1 / CPS-2 / MAME 2003-Plus 最佳核心与规范驱动名（自动兼容 Kawaks/MAME 旧版 ROM 及 GBA/MD/FDS 文件夹分类与磁碟机 BIOS）；新增字节级 ROM 实时加载进度条（含 MB/s 速率、5 步状态指示与 120MB 内存缓存秒开）；全新游戏库排序（按经典程度 / A→Z / Z→A）与三色红绿灯兼容性体检筛选（支持单款及一键批量移出红色不兼容项，绝不删除本地硬盘文件且可随时在目录管理中恢复）；智能操控预设扩充至 140+ 经典街机与家用机系列，安装包瘦身约 20%，全面升级视觉与赞赏体验。",
   "downloads": {
-    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.12/fbneo-plus-1.5.12-linux-amd64.fpk"
+    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.14/fbneo-plus-1.5.14-linux-amd64.fpk"
   }
 }
