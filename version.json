@@ -1,9 +1,9 @@
 {
-  "version": "1.5.14",
+  "version": "1.5.15",
   "published_at": "2026-12-02",
-  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.14",
-  "release_notes": "FBNeo Plus v1.5.14：内置 4 核 13,179 款街机通用 CRC32 智能路由引擎，零硬编码自动识别匹配 FBNeo / CPS-1 / CPS-2 / MAME 2003-Plus 最佳核心与规范驱动名（自动兼容 Kawaks/MAME 旧版 ROM 及 GBA/MD/FDS 文件夹分类与磁碟机 BIOS）；新增字节级 ROM 实时加载进度条（含 MB/s 速率、5 步状态指示与 120MB 内存缓存秒开）；全新游戏库排序（按经典程度 / A→Z / Z→A）与三色红绿灯兼容性体检筛选（支持单款及一键批量移出红色不兼容项，绝不删除本地硬盘文件且可随时在目录管理中恢复）；智能操控预设扩充至 140+ 经典街机与家用机系列，安装包瘦身约 20%，全面升级视觉与赞赏体验。",
+  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.15",
+  "release_notes": "FBNeo Plus v1.5.15：面向 3 万+ ROM 超大游戏库全面提速与深度体验升级。前端预索引 + 筛选结果缓存实现按经典程度排序与翻页毫秒级响应；新增全库 9 大游戏类型筛选（格斗/动作闯关/飞行射击/横版射击/RPG/体育竞速/益智/策略）与入库后台自动红绿灯兼容性体检；修复 FDS 磁碟机 BIOS 体检误报与一键切换核心实时计数更新，新增 ZX Spectrum (fuse) 与 Atari 5200 在线核心一键安装解锁畅玩；重构移动端触屏独立组合键胶囊条完整显示全部智能必杀键（告别裁切与 6 键上限）；修复纯绿 BIOS 测试帧误存封面问题，全面精修浅色/深色主题视觉与内存生命周期。",
   "downloads": {
-    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.14/fbneo-plus-1.5.14-linux-amd64.fpk"
+    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.15/fbneo-plus-1.5.15-linux-amd64.fpk"
   }
 }
