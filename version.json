@@ -4,6 +4,7 @@
   "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.5.17",
   "release_notes": "FBNeo Plus v1.5.17：全面修复手机/平板端二次打开仍重复加载游戏库的问题（全端毫秒级 IndexedDB 缓存秒开）；修复刮削/自动截取封面在重启服务、刷新页面、添加/重扫 ROM 后丢失问题并加入持久化封面索引与缓存版本校验；重构「来源与恢复」及单文件授权链路，消除阻塞探测与全盘同步扫描，弹窗秒开、选 ROM 秒开极速直达；优化「飞牛共享目录 / 添加单个 ROM / 选 ROM 秒开」入口说明；全面修复 CPS1 掉菜单/黑屏、MAME 92 游戏黑屏、FBNeo ngm2320/kov117 别名与 4 文件 PGM 校验、C64《星际大争霸2》多盘识别、ColecoVision BIOS 自动提取与提示、ZX Spectrum (fuse) 虚拟键盘与 Kempston 操控；消除非格斗/家用机误显示通用连招按钮并严格按主机真实硬件对齐触屏按键布局。",
   "downloads": {
-    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.17/fbneo-plus-1.5.17-linux-amd64.fpk"
+    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.17/fbneo-plus-1.5.17-linux-amd64.fpk",
+    "arm64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.5.17/fbneo-plus-1.5.17-linux-arm64.fpk"
   }
 }
