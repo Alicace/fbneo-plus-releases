@@ -1,0 +1,10 @@
+{
+  "version": "1.6.5",
+  "published_at": "2026-12-08",
+  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.5",
+  "release_notes": "v1.6.5 全面升级：支持电脑/U盘本地文件夹不上传直读游玩与批量上传入库（区分 NAS / 电脑标识），支持自动识别嵌套复古游戏整合包、自定义封面与金手指目录（含只读回退）、自定义封面镜像与网络代理、本地+在线双引擎手动选封面；新增主机大体积 ROM 压缩传输与浏览器本地缓存秒开、低配显卡兼容模式；触屏虚拟摇杆与键位设置深度整合并新增顶栏独立弹窗/全屏入口，全新高清圆角应用图标与官方数字签名。",
+  "downloads": {
+    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.5/fbneo-plus-1.6.5-linux-amd64.fpk",
+    "arm64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.5/fbneo-plus-1.6.5-linux-arm64.fpk"
+  }
+}
