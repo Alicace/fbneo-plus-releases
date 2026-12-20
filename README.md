@@ -6,26 +6,29 @@
 
 **100Play（原 FBNeo Plus 复古街机模拟器）全面升级！** 从街机双打到掌机冒险，把珍藏的游戏放进 NAS，在电脑、手机和电视上玩。
 
-**[下载 v1.6.7](https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.7)**　·　[高级功能](#高级功能)　·　[免费游玩](#免费游玩)　·　[第一次玩](#第一次玩)　·　[更新日志](CHANGELOG.md)
+**[下载 v1.6.8](https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.8)**　·　[高级功能](#高级功能)　·　[免费游玩](#免费游玩)　·　[第一次玩](#第一次玩)　·　[更新日志](CHANGELOG.md)
 
 ## 下载与升级
 
+**升级会重启 100Play。请先存档，结束正在进行的游戏和投屏，再沿用原安装渠道升级，保留应用数据。**
+
 | 飞牛设备 | 安装包 | 校验文件 |
 | --- | --- | --- |
-| Intel / AMD（x86_64） | [下载 amd64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.7/fbneo-plus-1.6.7-linux-amd64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.7/fbneo-plus-1.6.7-linux-amd64.fpk.sha256) |
-| ARM64（aarch64） | [下载 arm64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.7/fbneo-plus-1.6.7-linux-arm64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.7/fbneo-plus-1.6.7-linux-arm64.fpk.sha256) |
+| Intel / AMD（x86_64） | [下载 amd64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.8/fbneo-plus-1.6.8-linux-amd64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.8/fbneo-plus-1.6.8-linux-amd64.fpk.sha256) |
+| ARM64（aarch64） | [下载 arm64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.8/fbneo-plus-1.6.8-linux-arm64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.8/fbneo-plus-1.6.8-linux-arm64.fpk.sha256) |
 
-安装包沿用 fbneo-plus 文件名。手动安装请在飞牛「应用中心」选择对应的 .fpk 文件。升级前请备份存档与配置，沿用原安装渠道。TV 助手可在应用内「TV 模式」下载。
+安装包沿用 fbneo-plus 文件名。手动安装请在飞牛「应用中心」选择对应的 .fpk 文件。升级前请备份存档与配置。TV 助手可在应用内「TV 模式」下载。
 
 游戏和 BIOS 需自备。部分核心需另行安装，游戏兼容性和存档支持因核心及设备而异。
 
 ## 这次更新了什么
 
-- **游戏库**　优先按已有文件夹分类匹配核心，识别重复游戏，把不同版本分组展示，还能指定默认版本。支持导入天马和 gamelist.xml 本地资料，改善本地封面、图包和游戏内嵌图标的识别。
-- **NAS 运行**　让 NAS 运行游戏，在当前电脑或手机上看画面、用手柄或触屏操作，无需先配对电视。兼容的核心支持与浏览器共享存档。
-- **TV 助手**　支持电视直接玩和 NAS 投屏，改善配对、投屏声音和游戏库封面显示。可用的调键、金手指和存读档功能因游戏而异。
-- **手机与手柄**　优化横屏画面、悬浮按键、NDS 触笔、手柄映射及大文件加载。
-- **家庭存档**　在玩家中心为家人分别保存进度。
+- **首次打开与升级**　登录飞牛后打开 100Play，应用会自动登记设备并关联当前账号。遇到短暂的网络故障时会自动重试。
+- **刷新授权与价格**　点击「刷新授权」会重新查询权益和方案价格。连接异常或请求过于频繁时，页面会给出相应提示。
+- **多台 NAS 与多个账号**　改进多台 NAS 在同一网络下同时登记的处理。同一账号在多个窗口打开时合并重复请求，分别核对不同账号的权益。
+- **已付费用户**　授权服务短时不可用时，支持离线许可的功能可继续使用本机当前账号的有效许可。已到期或已确认撤销的权益不再生效。
+
+升级后请用原飞牛账号打开 100Play。如果权益还未显示，打开「高级功能」，点一次「刷新授权」。已付费的用户请勿重复付款。
 
 ## 高级功能
 
