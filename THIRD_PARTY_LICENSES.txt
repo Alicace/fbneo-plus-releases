@@ -1,8 +1,8 @@
 第三方开源组件与模拟核心许可声明 (Third-Party Licenses)
 ======================================================
 
-本应用的主体程序为私有闭源软件（详见 `LICENSE`）。
-安装包内随附的第三方模拟运行时与开源模拟核心均保持独立，
+本应用的主体程序为私有闭源软件（详见 `LICENSE.txt`）。
+以下位于 `app/web/ejs/` 目录下的第三方模拟运行时与核心模块均以独立文件形式运行，
 版权归各自原作者与开源社区所有，并遵循其原始许可条款：
 
 1. EmulatorJS (v4.2.3)
@@ -34,6 +34,7 @@
 
 9. melonDS (`melonds`) — Nintendo DS
    - 许可协议: GPL-3.0
+   - 白金兼容用非引导合成固件由 melonDS 73d7bad 生成；不含任天堂原机固件、BIOS 或存档。独立 GPL-3.0-or-later 对应源码、完整许可与生成方法见 app/web/ejs/firmware/。
 
 10. Mupen64Plus-Next (`mupen64plus_next`) — Nintendo 64
     - 许可协议: GPL-2.0
@@ -43,3 +44,150 @@
 
 12. 封面图库来源（仅在线刮削时按需请求）
     - Libretro Thumbnails (https://github.com/libretro-thumbnails)
+
+以下位于 `app/web/engines/` 目录下的独立离线怀旧 Web 引擎运行时（仅含空白开源运行时，不含任何游戏 ROM 或原机 BIOS 固件）：
+
+13. 步步高《伏魔记》及 RPG 运行时 (`bbk_fmj` — `fmj.kt` / `baye-fmj-app`)
+    - 项目主页: https://github.com/erduoniba/baye-fmj-app / https://github.com/kvinwang
+    - 许可协议: MIT License (Kotlin/JS Runtime: Apache-2.0)
+
+14. 步步高《三国霸业》运行时 (`bbk_baye` — `baye-alpha`)
+    - 项目主页: https://github.com/kvinwang/baye-alpha / https://github.com/kvinwang/baye
+    - 许可协议: GNU General Public License v2.0 (GPL-2.0)
+
+15. Java / Nokia J2ME 离线运行时 (`j2me` — `MyHoldFast/j2me-web`, 基于 Mozilla `pluot-sorbet` 与 `J2ME-Loader` WASM M3G / MascotCapsule 3D)
+    - 项目主页: https://github.com/MyHoldFast/j2me-web
+    - 许可协议: Apache License 2.0 (Apache-2.0)
+    - 附带音频/编码组件: `webaudio-tinysynth` (Apache-2.0), `BenzAMRRecorder` (MIT), `text-encoding` (Unlicense / Apache-2.0)
+
+16. 文曲星 NC1020 运行时 (`wqx_nc1020` — `leoncoolmoon/jswqx1020`)
+    - 项目主页: https://github.com/leoncoolmoon/jswqx1020
+    - 许可协议: GNU General Public License v3.0 (GPL-3.0)
+
+17. 文曲星 NC2000 运行时 (`wqx_nc2000` — `fwindpeak/NC2000-wasm`)
+    - 项目主页: https://github.com/fwindpeak/NC2000-wasm
+    - 许可协议: GNU General Public License v3.0 (GPL-3.0)
+
+18. GAM4988 Web Runtime (`bbk_gam4988`)
+    - 来源：用户本地 bbk-games-clean/src/eebbk-c/{web_main.c,libretro.c,s6502.c,libretro.h}
+    - GPL-3.0，完整许可位于 app/web/engines/bbk_gam4988/COPYING。
+    - 运行所需 gam4988.data.0/.1 由用户自行提供，安装包不含固件。
+
+19. LavaXEmu (`wqx_lava`)
+    - https://github.com/AloysHF/LavaXEmu
+    - GPL-2.0-or-later；完整许可见 app/web/engines/wqx_lava/COPYING。
+    - 独立 EmulatorJS 核心，未包含游戏 ROM。上游未实现音频硬件。
+
+20. GVBASIC Web Simulator (`wqx_gvbasic`)
+    - https://github.com/eatmeatHJ/gvbasic-web-simulator
+    - MIT；完整许可和字体来源见 app/web/engines/wqx_gvbasic/LICENSE、NOTICE.md。
+    - GNU Unifont 点阵字形采用 SIL OFL-1.1，全文见同目录 OFL.txt。
+    - 本地改动：指令边界暂停、独立 LCD 适配与 FBNeo bridge。
+
+v1.6.1 分发说明：完整来源、固定版本及本地适配代码另附在交付目录的 sources 压缩包。
+EmulatorJS 本地改动：允许 EJS_checkForUpdates=false 关闭开发环境联网版本检查。
+NC1020 的 12 MiB 新式 ROM 自动映射到原 JS 核心的 24 MiB 银行布局；未随包分发 ROM。
+
+NC1020 12 MiB 新式固件使用 NC2000-wasm 的 --nc1020 模式（GPL-3.0），旧式固件保留 jswqx1020。
+
+21. Ruffle 0.8.0 (Flash)
+    - 原样分发的 npm 浏览器运行时，MIT 或 Apache-2.0；许可证与固定来源：web/engines/flash/{LICENSE_MIT,LICENSE_APACHE,NOTICE.txt}。
+    - 项目：https://github.com/ruffle-rs/ruffle
+
+22. js-dos/emulators 8.5.3 (DOSBox)
+    - 原样分发的 GPLv2 DOSBox 浏览器运行时；来源、两级源码提交号和许可原文：web/engines/dos/{NOTICE.txt,LICENSE}。
+    - 随可执行件提供对应源码和构建说明：web/engines/dos/SOURCE.tar.gz。不随包提供游戏文件。
+    - 项目：https://github.com/js-dos/emulators
+
+23. PPSSPP / EmulatorJS 4.2.3
+    - 随包提供固定版本 ppsspp-thread-wasm.data 与 ppsspp-assets.zip。
+    - PPSSPP 项目与对应源代码 https://github.com/hrydgard/ppsspp
+    - EmulatorJS 4.2.3 构建项目 https://github.com/EmulatorJS/EmulatorJS/tree/v4.2.3
+    - PPSSPP 使用 GPL-2.0-or-later。核心资源取自 https://cdn.emulatorjs.org/4.2.3/data/cores/。
+
+24. 本地搜索拼音与简繁映射表（ICU 78.3，Unicode-3.0）
+    - 派生自 Traditional-Simplified 与 Han-Latin 数据；无联网查询或运行时 ICU 依赖。
+    - 来源：https://github.com/unicode-org/icu/tree/release-78.3
+
+UNICODE LICENSE V3
+
+COPYRIGHT AND PERMISSION NOTICE
+
+Copyright © 2016-2025 Unicode, Inc.
+
+NOTICE TO USER: Carefully read the following legal agreement. BY
+DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of data files and any associated documentation (the "Data Files") or
+software and any associated documentation (the "Software") to deal in the
+Data Files or Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, and/or sell
+copies of the Data Files or Software, and to permit persons to whom the
+Data Files or Software are furnished to do so, provided that either (a)
+this copyright and permission notice appear with all copies of the Data
+Files or Software, or (b) this copyright and permission notice appear in
+associated Documentation.
+
+THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+THIRD PARTY RIGHTS.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+FILES OR SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall
+not be used in advertising or otherwise to promote the sale, use or other
+dealings in these Data Files or Software without prior written
+authorization of the copyright holder.
+
+SPDX-License-Identifier: Unicode-3.0
+
+25. 吉里吉里2（Kirikiroid2 Web）
+    - 项目 https://github.com/fenghengzhi/kirikiroid2-web/tree/443ccb37b181cebe2cdc4472f0aa8c58b88ed51e
+    - 来自 https://krkr2.fenghengzhi.com/ 的构建 443ccb37b181cebe2cdc4472f0aa8c58b88ed51e-40426910458-1
+    - 原始运行时、资源及版权和许可声明位于 app/vn-engines/kirikiri2/，请参阅该目录的 LICENSE。
+    - jszip.min.js 采用 JSZip 3.10.1 的 MIT 许可。以下版权声明及 MIT 条款适用于 JSZip 和其中列出的依赖。
+
+JSZip 3.10.1
+Copyright (c) 2009-2016 Stuart Knightley, David Duponchel, Franz Buchinger, António Afonso
+
+pako
+Copyright (C) 2014-2017 by Vitaly Puzrin and Andrei Tuputcyn
+
+lie
+Copyright (c) 2014-2018 Calvin Metcalf, Jordan Harband
+
+immediate
+Copyright (c) 2012 Barnesandnoble.com, llc, Donavon West, Domenic Denicola, Brian Cavalier
+
+setimmediate
+Copyright (c) 2012 Barnesandnoble.com, llc, Donavon West, and Domenic Denicola
+
+The MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

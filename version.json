@@ -1,10 +1,10 @@
 {
-  "version": "1.6.5",
-  "published_at": "2026-12-08",
-  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.5",
-  "release_notes": "v1.6.5 全面升级：支持电脑/U盘本地文件夹不上传直读游玩与批量上传入库（区分 NAS / 电脑标识），支持自动识别嵌套复古游戏整合包、自定义封面与金手指目录（含只读回退）、自定义封面镜像与网络代理、本地+在线双引擎手动选封面；新增主机大体积 ROM 压缩传输与浏览器本地缓存秒开、低配显卡兼容模式；触屏虚拟摇杆与键位设置深度整合并新增顶栏独立弹窗/全屏入口，全新高清圆角应用图标与官方数字签名。",
+  "version": "1.6.7",
+  "published_at": "2026-12-20",
+  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.7",
+  "release_notes": "100Play v1.6.7 高级功能免费试用 1 个月，符合条件的账号和设备可领取。试用结束后需订阅开通才能继续使用高级功能，到期不自动扣费，免费功能照常使用。高级功能包括 DOS、Flash、H5、PSP、ONS、吉里吉里2 和 TV 模式。支持电视直接玩和 NAS 投屏，新增游戏版本分组、默认版本选择与家庭独立存档，改进本地封面识别、手机横屏操作和大文件加载。",
   "downloads": {
-    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.5/fbneo-plus-1.6.5-linux-amd64.fpk",
-    "arm64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.5/fbneo-plus-1.6.5-linux-arm64.fpk"
+    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.7/fbneo-plus-1.6.7-linux-amd64.fpk",
+    "arm64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.7/fbneo-plus-1.6.7-linux-arm64.fpk"
   }
 }
