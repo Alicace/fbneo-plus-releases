@@ -6,7 +6,7 @@
 
 **100Play（原 FBNeo Plus 复古街机模拟器）全面升级！** 从街机双打到掌机冒险，把珍藏的游戏放进 NAS，在电脑、手机和电视上玩。
 
-**[下载 v1.6.8](https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.8)**　·　[高级功能](#高级功能)　·　[免费游玩](#免费游玩)　·　[第一次玩](#第一次玩)　·　[更新日志](CHANGELOG.md)
+**[下载 v1.6.9](https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.9)**　·　[高级功能](#高级功能)　·　[免费游玩](#免费游玩)　·　[第一次玩](#第一次玩)　·　[更新日志](CHANGELOG.md)
 
 ## 下载与升级
 
@@ -14,8 +14,8 @@
 
 | 飞牛设备 | 安装包 | 校验文件 |
 | --- | --- | --- |
-| Intel / AMD（x86_64） | [下载 amd64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.8/fbneo-plus-1.6.8-linux-amd64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.8/fbneo-plus-1.6.8-linux-amd64.fpk.sha256) |
-| ARM64（aarch64） | [下载 arm64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.8/fbneo-plus-1.6.8-linux-arm64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.8/fbneo-plus-1.6.8-linux-arm64.fpk.sha256) |
+| Intel / AMD（x86_64） | [下载 amd64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.9/fbneo-plus-1.6.9-linux-amd64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.9/fbneo-plus-1.6.9-linux-amd64.fpk.sha256) |
+| ARM64（aarch64） | [下载 arm64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.9/fbneo-plus-1.6.9-linux-arm64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.9/fbneo-plus-1.6.9-linux-arm64.fpk.sha256) |
 
 安装包沿用 fbneo-plus 文件名。手动安装请在飞牛「应用中心」选择对应的 .fpk 文件。升级前请备份存档与配置。TV 助手可在应用内「TV 模式」下载。
 
@@ -23,12 +23,15 @@
 
 ## 这次更新了什么
 
-- **首次打开与升级**　登录飞牛后打开 100Play，应用会自动登记设备并关联当前账号。遇到短暂的网络故障时会自动重试。
-- **刷新授权与价格**　点击「刷新授权」会重新查询权益和方案价格。连接异常或请求过于频繁时，页面会给出相应提示。
-- **多台 NAS 与多个账号**　改进多台 NAS 在同一网络下同时登记的处理。同一账号在多个窗口打开时合并重复请求，分别核对不同账号的权益。
-- **已付费用户**　授权服务短时不可用时，支持离线许可的功能可继续使用本机当前账号的有效许可。已到期或已确认撤销的权益不再生效。
+- **授权刷新**　修复部分用户已登录飞牛，仍看不到高级功能权益和价格的问题。打开 100Play 后会在后台关联当前账号，遇到短暂网络故障会自动重试。点击「刷新授权」可重新查询权益和价格。
+- **退出与切换账号**　在「玩家中心 → 概览」退出 100Play 后，可选择「普通账号登录」。退出会断开当前投屏，飞牛桌面仍保持登录。
+- **独立登录**　飞牛用户可从 HTTPS 飞牛桌面进入「玩家中心 → 概览 → 本人独立登录」，单独设置 100Play 密码。在内网独立登录页输入页面显示的登录名（含开头的 @）和该密码，即可沿用原玩家档案和存档。请勿输入飞牛系统密码。
+- **家庭账号**　管理员可以创建普通账号、重置密码、移除账号或恢复保留的资料。创建并启用普通账号时，应用会尝试自动开启内网登录入口。若入口未开启，请在「玩家中心 → 家庭 → 独立登录入口」检查设置。
+- **分享与隐私**　可直接勾选同意协议，再点「一键开启」。协议全文仍可随时展开查看。
+- **游戏兼容性**　改进 FBNeo 街机和 PS1 的 BIOS 识别，优化 PS1 多盘游戏的换盘提示。
+- **故障诊断**　在「模拟器设置」中选择「导出故障诊断」，可查看网络连接、授权、游戏启动与延迟等信息。最近 30 分钟内的有限记录只保留在本机内存中，不会自动上传。
 
-升级后请用原飞牛账号打开 100Play。如果权益还未显示，打开「高级功能」，点一次「刷新授权」。已付费的用户请勿重复付款。
+升级后请关闭旧页面，用原飞牛账号重新打开 100Play。若权益还未显示，请在「高级功能」中点一次「刷新授权」。已付费用户请勿重复付款。若问题持续，请尽快导出诊断文件，私下交给支持人员。
 
 ## 高级功能
 

@@ -1,10 +1,10 @@
 {
-  "version": "1.6.8",
+  "version": "1.6.9",
   "published_at": "2026-12-20",
-  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.8",
-  "release_notes": "100Play v1.6.8 高级功能免费试用 1 个月，符合条件的账号和设备可领取。试用后继续使用高级功能需订阅开通，到期不自动扣费，免费功能照常使用。高级功能包括 DOS、Flash、H5、PSP、ONS、吉里吉里2 和 TV 模式。修复部分用户升级后高级功能无法验证、刷新授权无响应及报价加载失败的问题。改进多台 NAS 和多个账号同时登录时的登记与权益核验，保护已有的有效本地许可。升级会重启应用，请先存档并结束游戏，保留原有应用数据。",
+  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.9",
+  "release_notes": "100Play v1.6.9 高级功能免费试用 1 个月，符合条件的账号和设备可领取。试用后继续使用高级功能需订阅开通，到期不自动扣费，免费功能照常使用。高级功能包括 DOS、Flash、H5、PSP、ONS、吉里吉里2 和 TV 模式。修复部分飞牛用户登录后无法刷新权益和价格的问题。支持用独立的 100Play 密码登录本人档案，改进普通账号管理与退出流程，新增本地故障诊断导出，优化街机和 PS1 的 BIOS 识别与多盘游戏换盘提示。升级会重启应用，请先存档并结束游戏和投屏，保留原有应用数据。",
   "downloads": {
-    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.8/fbneo-plus-1.6.8-linux-amd64.fpk",
-    "arm64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.8/fbneo-plus-1.6.8-linux-arm64.fpk"
+    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.9/fbneo-plus-1.6.9-linux-amd64.fpk",
+    "arm64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.9/fbneo-plus-1.6.9-linux-arm64.fpk"
   }
 }
