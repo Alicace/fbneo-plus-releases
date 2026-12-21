@@ -6,7 +6,7 @@
 
 **100Play（原 FBNeo Plus 复古街机模拟器）全面升级！** 从街机双打到掌机冒险，把珍藏的游戏放进 NAS，在电脑、手机和电视上玩。
 
-**[下载 v1.6.9](https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.9)**　·　[高级功能](#高级功能)　·　[免费游玩](#免费游玩)　·　[第一次玩](#第一次玩)　·　[更新日志](CHANGELOG.md)
+**[下载 v1.6.12](https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.12)**　·　[高级功能](#高级功能)　·　[免费游玩](#免费游玩)　·　[第一次玩](#第一次玩)　·　[更新日志](CHANGELOG.md)
 
 ## 下载与升级
 
@@ -14,8 +14,8 @@
 
 | 飞牛设备 | 安装包 | 校验文件 |
 | --- | --- | --- |
-| Intel / AMD（x86_64） | [下载 amd64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.9/fbneo-plus-1.6.9-linux-amd64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.9/fbneo-plus-1.6.9-linux-amd64.fpk.sha256) |
-| ARM64（aarch64） | [下载 arm64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.9/fbneo-plus-1.6.9-linux-arm64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.9/fbneo-plus-1.6.9-linux-arm64.fpk.sha256) |
+| Intel / AMD（x86_64） | [下载 amd64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.12/fbneo-plus-1.6.12-linux-amd64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.12/fbneo-plus-1.6.12-linux-amd64.fpk.sha256) |
+| ARM64（aarch64） | [下载 arm64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.12/fbneo-plus-1.6.12-linux-arm64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.12/fbneo-plus-1.6.12-linux-arm64.fpk.sha256) |
 
 安装包沿用 fbneo-plus 文件名。手动安装请在飞牛「应用中心」选择对应的 .fpk 文件。升级前请备份存档与配置。TV 助手可在应用内「TV 模式」下载。
 
@@ -23,15 +23,12 @@
 
 ## 这次更新了什么
 
-- **授权刷新**　修复部分用户已登录飞牛，仍看不到高级功能权益和价格的问题。打开 100Play 后会在后台关联当前账号，遇到短暂网络故障会自动重试。点击「刷新授权」可重新查询权益和价格。
-- **退出与切换账号**　在「玩家中心 → 概览」退出 100Play 后，可选择「普通账号登录」。退出会断开当前投屏，飞牛桌面仍保持登录。
-- **独立登录**　飞牛用户可从 HTTPS 飞牛桌面进入「玩家中心 → 概览 → 本人独立登录」，单独设置 100Play 密码。在内网独立登录页输入页面显示的登录名（含开头的 @）和该密码，即可沿用原玩家档案和存档。请勿输入飞牛系统密码。
-- **家庭账号**　管理员可以创建普通账号、重置密码、移除账号或恢复保留的资料。创建并启用普通账号时，应用会尝试自动开启内网登录入口。若入口未开启，请在「玩家中心 → 家庭 → 独立登录入口」检查设置。
-- **分享与隐私**　可直接勾选同意协议，再点「一键开启」。协议全文仍可随时展开查看。
-- **游戏兼容性**　改进 FBNeo 街机和 PS1 的 BIOS 识别，优化 PS1 多盘游戏的换盘提示。
-- **故障诊断**　在「模拟器设置」中选择「导出故障诊断」，可查看网络连接、授权、游戏启动与延迟等信息。最近 30 分钟内的有限记录只保留在本机内存中，不会自动上传。
-
-升级后请关闭旧页面，用原飞牛账号重新打开 100Play。若权益还未显示，请在「高级功能」中点一次「刷新授权」。已付费用户请勿重复付款。若问题持续，请尽快导出诊断文件，私下交给支持人员。
+- **游戏数据备份与恢复**　在「备份与恢复」选择飞牛文件夹，备份 NAS 上的存档、游玩记录、收藏、笔记和合集。管理员选择「全部账号」还可备份家庭账号与旧版共享存档。换机后先准备对应账号并扫描游戏，再选择完整的备份文件夹，核对预览后恢复。备份不含游戏文件、登录信息或高级授权。
+- **虚拟按键与组合宏**　调整触屏按钮的大小、间距和文字排版。编辑连招时可把方向和动作键放在同一步，再按顺序组合多步输入。
+- **街机与 PSP**　FBNeo 浏览器核心仍需在线安装。主站连接中断时会自动尝试两条第三方加速线路及 GitHub 官方发布包。备用方式每条线路最多需读取约 72 MB 的发布包数据，并对下载内容和提取的核心分别做 SHA-256 校验。若仍失败，可在「核心管理 → 已安装」选择「本地上传」或「飞牛导入」。PSP 改进了分段读取和异常提示。
+- **电视与授权**　简化 TV 助手配对，展开「电视接收设置」。授权刷新失败时，可从提示中查看网络连接异常。已付费用户请勿重复付款。
+- **下载更新**　点击「检查更新」发现新版本后，可选择国内加速线路，再点「下载新包」，也可打开「GitHub 下载页」。使用第三方加速下载后，请和 GitHub 上的 SHA-256 校验文件核对。
+- **故障诊断**　导出时由 NAS 检查授权服务和核心下载源，并汇总近期游戏启动、帧率、音频、配对和投屏记录。文件可能含游戏名和 ROM 文件名，请先检查内容，再私下交给支持人员。
 
 ## 高级功能
 
