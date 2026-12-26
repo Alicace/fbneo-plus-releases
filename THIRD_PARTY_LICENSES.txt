@@ -99,11 +99,12 @@ NC1020 12 MiB 新式固件使用 NC2000-wasm 的 --nc1020 模式（GPL-3.0），
     - 随可执行件提供对应源码和构建说明：web/engines/dos/SOURCE.tar.gz。不随包提供游戏文件。
     - 项目：https://github.com/js-dos/emulators
 
-23. PPSSPP / EmulatorJS 4.2.3
+23. PPSSPP (EmulatorJS core 2.0.3) / EmulatorJS 4.2.3
     - 随包提供固定版本 ppsspp-thread-wasm.data 与 ppsspp-assets.zip。
     - PPSSPP 项目与对应源代码 https://github.com/hrydgard/ppsspp
     - EmulatorJS 4.2.3 构建项目 https://github.com/EmulatorJS/EmulatorJS/tree/v4.2.3
-    - PPSSPP 使用 GPL-2.0-or-later。核心资源取自 https://cdn.emulatorjs.org/4.2.3/data/cores/。
+    - PPSSPP 使用 GPL-2.0-or-later。浏览器移植源代码 https://github.com/EmulatorJS/ppsspp
+    - 线程包和配套资源取自 https://cdn.emulatorjs.org/nightly/data/cores/，随包固定，线程包 SHA-256 46ba9d7a749b5114c76c2485fc1b88bc30ef705b1568af4c43cbef5618403825。
 
 24. 本地搜索拼音与简繁映射表（ICU 78.3，Unicode-3.0）
     - 派生自 Traditional-Simplified 与 Han-Latin 数据；无联网查询或运行时 ICU 依赖。
@@ -191,3 +192,32 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+Go backend · github.com/ulikunitz/xz v0.5.17 (LZMA2)
+
+Copyright (c) 2014-2022  Ulrich Kunitz
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* My name, Ulrich Kunitz, may not be used to endorse or promote products
+  derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

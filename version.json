@@ -1,10 +1,1 @@
-{
-  "version": "1.6.12",
-  "published_at": "2026-12-21",
-  "release_url": "https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.12",
-  "release_notes": "v1.6.12：新增游戏数据备份与换机恢复，支持飞牛文件夹选择及管理员全账号备份。改进 FBNeo 在线下载和安装校验，增加更新包加速下载。优化虚拟按键、组合宏、连招编辑及小屏布局。完善 PSP 镜像读取、电视助手配对及授权提示。导出诊断时自动检测网络，记录游戏启动、帧率、音频及投屏状态。升级前请退出游戏和投屏，保留应用数据。",
-  "downloads": {
-    "x86_64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.12/fbneo-plus-1.6.12-linux-amd64.fpk",
-    "arm64": "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.12/fbneo-plus-1.6.12-linux-arm64.fpk"
-  }
-}
+{"downloads":{"arm64":"https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.14/fbneo-plus-1.6.14-linux-arm64.fpk","x86_64":"https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.14/fbneo-plus-1.6.14-linux-amd64.fpk"},"published_at":"2026-12-26","release_notes":"v1.6.14：Build 13 优化在线核心下载，新增国内镜像、自动换源、FBNeo 分段重试和下载进度，支持校验官方核心后手动导入。改善首次安装和弱网下的授权查询与套餐显示，支持网络恢复后重试。优化独立登录、家庭账号权限和私人存档恢复，改进街机选核、父包与 BIOS 检查。支持 NAS 原生运行《电子基盘》原版和配牌版，支持三片文件或 ZIP、私人机台数据与即时存档。新增游戏库一键去重及版本选择，保留原文件和各版存档。游戏工具栏可一键隐藏，点「菜单」即可展开。优化手机横屏、触控和联机，支持 ONS 和吉里吉里2 按需安装组件。PSP 自动选择浏览器或 NAS 本页运行，本页运行与电视投屏分开校验，优化 H5 启动和画面适配，按游戏显示键位。支持一键导出加密诊断，加强程序保护和更新验签。","release_url":"https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.14","version":"1.6.14"}

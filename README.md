@@ -6,7 +6,7 @@
 
 **100Play（原 FBNeo Plus 复古街机模拟器）全面升级！** 从街机双打到掌机冒险，把珍藏的游戏放进 NAS，在电脑、手机和电视上玩。
 
-**[下载 v1.6.12](https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.12)**　·　[高级功能](#高级功能)　·　[免费游玩](#免费游玩)　·　[第一次玩](#第一次玩)　·　[更新日志](CHANGELOG.md)
+**[下载 v1.6.14](https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.6.14)**　·　[高级功能](#高级功能)　·　[免费游玩](#免费游玩)　·　[第一次玩](#第一次玩)　·　[更新日志](CHANGELOG.md)
 
 ## 下载与升级
 
@@ -14,8 +14,8 @@
 
 | 飞牛设备 | 安装包 | 校验文件 |
 | --- | --- | --- |
-| Intel / AMD（x86_64） | [下载 amd64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.12/fbneo-plus-1.6.12-linux-amd64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.12/fbneo-plus-1.6.12-linux-amd64.fpk.sha256) |
-| ARM64（aarch64） | [下载 arm64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.12/fbneo-plus-1.6.12-linux-arm64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.12/fbneo-plus-1.6.12-linux-arm64.fpk.sha256) |
+| Intel / AMD（x86_64） | [下载 amd64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.14/fbneo-plus-1.6.14-linux-amd64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.14/fbneo-plus-1.6.14-linux-amd64.fpk.sha256) |
+| ARM64（aarch64） | [下载 arm64.fpk](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.14/fbneo-plus-1.6.14-linux-arm64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.6.14/fbneo-plus-1.6.14-linux-arm64.fpk.sha256) |
 
 安装包沿用 fbneo-plus 文件名。手动安装请在飞牛「应用中心」选择对应的 .fpk 文件。升级前请备份存档与配置。TV 助手可在应用内「TV 模式」下载。
 
@@ -23,12 +23,13 @@
 
 ## 这次更新了什么
 
-- **游戏数据备份与恢复**　在「备份与恢复」选择飞牛文件夹，备份 NAS 上的存档、游玩记录、收藏、笔记和合集。管理员选择「全部账号」还可备份家庭账号与旧版共享存档。换机后先准备对应账号并扫描游戏，再选择完整的备份文件夹，核对预览后恢复。备份不含游戏文件、登录信息或高级授权。
-- **虚拟按键与组合宏**　调整触屏按钮的大小、间距和文字排版。编辑连招时可把方向和动作键放在同一步，再按顺序组合多步输入。
-- **街机与 PSP**　FBNeo 浏览器核心仍需在线安装。主站连接中断时会自动尝试两条第三方加速线路及 GitHub 官方发布包。备用方式每条线路最多需读取约 72 MB 的发布包数据，并对下载内容和提取的核心分别做 SHA-256 校验。若仍失败，可在「核心管理 → 已安装」选择「本地上传」或「飞牛导入」。PSP 改进了分段读取和异常提示。
-- **电视与授权**　简化 TV 助手配对，展开「电视接收设置」。授权刷新失败时，可从提示中查看网络连接异常。已付费用户请勿重复付款。
-- **下载更新**　点击「检查更新」发现新版本后，可选择国内加速线路，再点「下载新包」，也可打开「GitHub 下载页」。使用第三方加速下载后，请和 GitHub 上的 SHA-256 校验文件核对。
-- **故障诊断**　导出时由 NAS 检查授权服务和核心下载源，并汇总近期游戏启动、帧率、音频、配对和投屏记录。文件可能含游戏名和 ROM 文件名，请先检查内容，再私下交给支持人员。
+- **在线核心**　20 个浏览器核心优先使用国内镜像，下载慢时自动换源。FBNeo 支持分段重试，下载时可查看进度和校验状态。
+- **全屏游玩**　PSP 和其他使用 NAS 本页运行的游戏可以点「隐藏」收起状态栏和操作按钮，点「菜单」重新展开。小按钮随操作栏位置吸附到屏幕角落，优先使用画面黑边，空间不足时等比调整画面。虚拟按键仍可单独开关。暂停、连接中断或需要确认结束时，会显示相应操作。
+- **浏览器、H5 与视觉小说**　普通游戏窗口和 H5 游戏也能一键收起工具栏。ONS、吉里吉里2 的「菜单」入口更易点按，收起后按回车可以继续游戏。手机原有的防误触锁定仍可使用。
+- **游戏库**　「一键去重」会把同一游戏的多个版本折叠到一张卡片。点「查看全部版本」可选其他版本，原文件和每个版本的存档都会保留。
+- **街机与 PSP**　改进街机核心选择、父包和 BIOS 提示。NAS 支持运行《电子基盘》原版和配牌版，可读取三片文件或 ZIP。PSP 会按设备条件选择浏览器或 NAS 本页运行。本页游玩和电视投屏分别检查运行条件。
+- **核心与存档**　管理员可在「核心管理 → 视觉小说」按需安装 ONS 和吉里吉里2 的配套组件。改进私人存档恢复、手机横屏和触控操作。FBNeo 浏览器核心仍通过在线安装获取。
+- **账户与维护**　改进弱网下的授权查询、套餐显示和家庭账号权限。支持导出加密诊断文件，并为应用更新增加签名校验。
 
 ## 高级功能
 
