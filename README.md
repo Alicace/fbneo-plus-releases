@@ -1,164 +1,27 @@
 ![100Play 全能模拟器 · 家庭游戏库](docs/100play.png)
 
-# 100Play 全能模拟器 · 飞牛 fnOS 与 Docker
+# 100Play 全能模拟器 · 飞牛 fnOS 版（AMD64 / ARM64）
 
-**[下载 v1.7.0](https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.7.0)** · [Docker 安装](#docker-安装) · [电视与投影](#电视与投影) · [第一次玩](#第一次玩) · [更新日志](CHANGELOG.md)
+**[下载 v1.7.0](https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.7.0)** · [选择安装包](#下载与升级) · [电视与投影](#电视与投影) · [第一次玩](#第一次玩) · [更新日志](CHANGELOG.md)
 
 把自己的游戏放进 NAS，在电脑、手机或大屏上玩。100Play 原名 FBNeo Plus，飞牛安装包仍沿用 `fbneo-plus` 文件名。
 
-**飞牛版新增 HDMI 直投和 TV 助手免 PIN 重连。Docker 版支持独立账号、个人存档和本地同屏。**
+**v1.7.0 新增 HDMI 直投和 TV 助手免 PIN 重连，改进了虚拟手柄、多人联机和存档保护。**
 
 ## 下载与升级
 
-| 在哪里用 | 下载 | 校验 |
-| --- | --- | --- |
-| 飞牛 · Intel / AMD | [amd64 FPK](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/fbneo-plus-1.7.0-linux-amd64.fpk) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/fbneo-plus-1.7.0-linux-amd64.fpk.sha256) |
-| 飞牛 · ARM64 | [arm64 FPK](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/fbneo-plus-1.7.0-linux-arm64.fpk) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/fbneo-plus-1.7.0-linux-arm64.fpk.sha256) |
-| Android 电视 / 投影仪 | [TV 助手 APK · 1060726](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-TV-1.6.7-1060726.apk) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/SHA256SUMS) |
-| Docker · 在线安装 | [双架构初始化小包](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-online.zip) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/Online-SHA256SUMS) |
-| Docker · 完整套件 | [amd64 ZIP](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-06265b7-amd64.zip) · [arm64 ZIP](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-06265b7-arm64.zip) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/Docker-SHA256SUMS) |
+按 NAS 的处理器架构选择一个安装包。升级前请先存档、退出游戏和投屏，并备份存档与配置。
 
-升级前请存档、退出游戏和投屏，并备份存档与配置。飞牛用户在「应用中心」沿用原渠道升级，保留应用数据。已装 1.7.0 内测版不会收到同版本更新提示。
+| 飞牛 fnOS 设备 | 安装包 | 校验 |
+| --- | --- | --- |
+| Intel / AMD（x86_64） | [下载 AMD64 版 FPK](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/fbneo-plus-1.7.0-linux-amd64.fpk) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/fbneo-plus-1.7.0-linux-amd64.fpk.sha256) |
+| ARM64（aarch64） | [下载 ARM64 版 FPK](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/fbneo-plus-1.7.0-linux-arm64.fpk) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/fbneo-plus-1.7.0-linux-arm64.fpk.sha256) |
+
+**可选配套应用**　[下载 TV 助手 APK · 1060726](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-TV-1.6.7-1060726.apk)（[校验值](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/SHA256SUMS)）。使用安卓电视或投影仪配对时安装，HDMI 直投无需安装助手。
+
+请在飞牛「应用中心」沿用原渠道升级，保留应用数据。已装 1.7.0 内测版的用户不会收到同版本更新提示。
 
 游戏与 BIOS 需自备。使用 FBNeo 时，请由管理员在「核心管理」中联网安装。
-
-## Docker 安装
-
-适用于运行 64 位 Linux 的 Intel、AMD 和 ARM 设备。Docker 版使用本机账号，支持浏览器游玩和本地同屏。远程联机、NAS 投屏和 HDMI 直投请使用飞牛版。
-
-**已有实例请先看[保留账号与存档升级](docs/Docker.md#已有安装如何升级)**。原目录、`.env`、`auth/`、`roms/` 和项目的 `state` 数据卷要一起保留。不要重新初始化或删除卷。
-
-### 在线拉取
-
-[下载在线运行配置](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/compose.yaml) · [下载免填参数的 ZIP 下载器](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/compose-download.yaml) · [查看公开镜像](https://github.com/Alicace/fbneo-plus-releases/pkgs/container/100play)
-
-**只想先下载镜像**，在 Docker 中搜索或拉取 `ghcr.io/alicace/100play:1.7.0`。同一地址自动选择 AMD64 或 ARM64，也可用终端执行下面的命令。
-
-```sh
-docker pull ghcr.io/alicace/100play:1.7.0
-```
-
-**要启动并登录**，请先创建本机账号和 HTTPS 证书。初次安装没有默认密码。
-
-1. 下载并解压[初始化小包](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-online.zip)到新的非公开目录。需要 Docker Compose V2、Python 3 和支持 `req -addext` 的 OpenSSL。
-2. 在解压目录执行下面的命令。按提示输入 NAS 固定局域网 IPv4、所有者账号、可选普通成员和各自的密码。脚本会生成本机 HTTPS 证书和 `.env`。此步骤只做一次。
-
-```sh
-sha256sum -c SHA256SUMS
-chmod u+x bin/initlocal-*
-sudo python3 -I setup.py
-```
-
-3. 在 Docker 的 Compose 编辑器选择**刚才的目录**，加载该目录的 `.env`，粘贴以下配置并启动。Docker 会按 CPU 架构拉取镜像。小包已附[相同配置](compose.yaml)，用终端安装可直接跳到下方启动命令。
-
-```yaml
-services:
-  play:
-    image: ghcr.io/alicace/100play:1.7.0
-    pull_policy: missing
-    user: "10001:10001"
-    read_only: true
-    cap_drop: ["ALL"]
-    security_opt: ["no-new-privileges:true"]
-    tmpfs: ["/tmp:size=128m,mode=1777,noexec,nosuid,nodev"]
-    ports:
-      - "${PLAY_IP:?缺少局域网地址}:18640:18640"
-    environment:
-      FBNEO_LAN_IPV4: "${PLAY_IP:?缺少局域网地址}"
-      FBNEO_PLAYER_MODE: docker-direct-tls
-      FBNEO_PLAYER_ORIGIN: "https://${PLAY_IP:?缺少局域网地址}:18640"
-      FBNEO_PLAYER_OWNER: "${PLAY_OWNER:?缺少所有者账号}"
-    volumes:
-      - type: volume
-        source: state
-        target: /data
-      - type: bind
-        source: ./auth
-        target: /run/fbneo-auth
-        read_only: true
-        bind:
-          create_host_path: false
-      - type: bind
-        source: ./roms
-        target: /roms
-        read_only: true
-        bind:
-          create_host_path: false
-    healthcheck:
-      test: ["CMD", "/entry", "health"]
-      interval: 20s
-      start_period: 30s
-      timeout: 5s
-      retries: 3
-    stop_grace_period: 30s
-    restart: "no"
-
-volumes:
-  state: {}
-```
-
-```sh
-sudo docker compose config -q
-sudo docker compose pull
-sudo docker compose up -d
-sudo docker compose ps
-```
-
-等状态显示 `healthy`，核对[证书指纹](docs/Docker.md#访问与证书)后，打开脚本给出的地址，例如 `https://192.168.1.30:18640/`。游戏放到 `roms/`，用所有者账号重新扫描。NAS 重启后回原目录执行 `sudo docker compose start`。
-
-<details>
-<summary><strong>无法访问 ghcr.io？展开复制自动下载 ZIP 的 Compose</strong></summary>
-
-**粘贴 Compose 下载完整安装包**　新建一个空项目，把下面的配置贴到 Docker 的 Compose 编辑器，或直接使用 [compose-download.yaml](compose-download.yaml)。选择支持相对路径的项目目录，启动一次即可自动识别架构、下载、校验并解压。下载器只挂载 `./download`，无需访问 Docker 套接字。
-
-```yaml
-services:
-  download:
-    image: python:3.13-alpine@sha256:2dafa4c95926379dcc636436837cce19e084c7c42cf65f141e011529febca06e
-    read_only: true
-    cap_drop: [ALL]
-    security_opt: ["no-new-privileges:true"]
-    restart: "no"
-    volumes: ["./download:/out"]
-    entrypoint: ["python3", "-I", "-u", "-c"]
-    command:
-      - |
-        import hashlib, os, pathlib, platform, tempfile, urllib.request, zipfile
-        cpu = platform.machine()
-        arch = {"x86_64":"amd64", "aarch64":"arm64", "arm64":"arm64"}.get(cpu)
-        if not arch:
-            raise SystemExit("不支持的架构 " + cpu)
-        sha = {
-            "amd64":"de19c8222a3d9c9f5cfd74195161b0fd465e5feda6f1acd6a59ff3dcf41ffbee",
-            "arm64":"b46f371d3172a23396736979463bd070c2d5a31dbe1dbb23baba46281b5f6c50"
-        }[arch]
-        base = "https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/"
-        name = "100Play-Docker-1.7.0-06265b7-" + arch
-        out = pathlib.Path("/out") / name
-        if os.path.lexists(out):
-            raise SystemExit("已存在，未覆盖。请检查 download/" + name)
-        print("正在下载 " + name)
-        with tempfile.TemporaryDirectory(dir=out.parent) as work:
-            tmp = pathlib.Path(work)
-            h = hashlib.sha256()
-            with urllib.request.urlopen(base + name + ".zip", timeout=120) as r, (tmp/"kit.zip").open("xb") as f:
-                while block := r.read(1024*1024):
-                    f.write(block)
-                    h.update(block)
-                    if f.tell() % (64*1024*1024) == 0:
-                        print(f.tell() // 1048576, "MiB")
-            if h.hexdigest() != sha:
-                raise SystemExit("下载校验失败，未解压。")
-            with zipfile.ZipFile(tmp/"kit.zip") as z:
-                z.extractall(tmp)
-            (tmp/name/"bin"/("initlocal-" + arch)).chmod(0o755)
-            (tmp/name).rename(out)
-        print("校验通过。请进入 download/" + name + " 阅读 README.md。")
-```
-
-看到「校验通过」并退出是正常结果。进入项目下 `download/100Play-Docker-1.7.0-06265b7-架构/`，按[完整套件安装步骤](docs/Docker.md#完整套件安装)载入镜像并完成首次建号。如果系统无法拉取 Python 镜像或访问 GitHub，可在电脑下载上表对应的 ZIP，再复制到 NAS 解压。
-
-</details>
 
 ## 电视与投影
 
@@ -204,8 +67,6 @@ services:
 | 经典手机 | 诺基亚等老手机上的 Java 游戏（J2ME） |
 
 ## 第一次玩
-
-以下以飞牛版为例。Docker 用户请将游戏放在 `roms/`。
 
 1. **添加游戏**　选择「添加游戏」，授权已有的飞牛游戏目录。也可用支持的电脑浏览器打开本地或 U 盘文件夹，直接读取游戏。
 2. **检查核心**　保留原来的 FC、GBA 等分类目录。遇到缺少核心或固件的提示，打开「核心管理」和「BIOS 与体检」查看对应项目。
