@@ -1,0 +1,43 @@
+services:
+  play:
+    image: ghcr.io/alicace/100play:1.7.0
+    pull_policy: missing
+    user: "10001:10001"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    tmpfs: ["/tmp:size=128m,mode=1777,noexec,nosuid,nodev"]
+    ports:
+      - "${PLAY_IP:?缺少局域网地址}:18640:18640"
+    environment:
+      FBNEO_LAN_IPV4: "${PLAY_IP:?缺少局域网地址}"
+      FBNEO_PLAYER_MODE: docker-direct-tls
+      FBNEO_PLAYER_ORIGIN: "https://${PLAY_IP:?缺少局域网地址}:18640"
+      FBNEO_PLAYER_OWNER: "${PLAY_OWNER:?缺少所有者账号}"
+    volumes:
+      - type: volume
+        source: state
+        target: /data
+      - type: bind
+        source: ./auth
+        target: /run/fbneo-auth
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./roms
+        target: /roms
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "/entry", "health"]
+      interval: 20s
+      start_period: 30s
+      timeout: 5s
+      retries: 3
+    stop_grace_period: 30s
+    restart: "no"
+
+volumes:
+  state: {}
