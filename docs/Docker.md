@@ -8,8 +8,8 @@
 
 | 在哪里用 | 下载 | 校验 |
 | --- | --- | --- |
-| Docker · 在线安装 | [双架构初始化小包](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-online.zip) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/Online-SHA256SUMS) |
-| Docker · 完整套件 | [amd64 ZIP](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-06265b7-amd64.zip) · [arm64 ZIP](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-06265b7-arm64.zip) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/Docker-SHA256SUMS) |
+| Docker · 在线安装 | [双架构初始化小包](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-online.zip) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/Online-SHA256SUMS) |
+| Docker · 完整套件 | [amd64 ZIP](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-06265b7-amd64.zip) · [arm64 ZIP](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-06265b7-arm64.zip) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/Docker-SHA256SUMS) |
 
 ## 在线安装
 

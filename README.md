@@ -12,11 +12,11 @@
 
 | 在哪里用 | 下载 | 校验 |
 | --- | --- | --- |
-| 飞牛 · Intel / AMD | [amd64 FPK](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/fbneo-plus-1.7.0-linux-amd64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/fbneo-plus-1.7.0-linux-amd64.fpk.sha256) |
-| 飞牛 · ARM64 | [arm64 FPK](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/fbneo-plus-1.7.0-linux-arm64.fpk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/fbneo-plus-1.7.0-linux-arm64.fpk.sha256) |
-| Android 电视 / 投影仪 | [TV 助手 APK · 1060726](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-TV-1.6.7-1060726.apk) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/SHA256SUMS) |
-| Docker · 在线安装 | [双架构初始化小包](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-online.zip) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/Online-SHA256SUMS) |
-| Docker · 完整套件 | [amd64 ZIP](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-06265b7-amd64.zip) · [arm64 ZIP](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-06265b7-arm64.zip) | [SHA-256](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/Docker-SHA256SUMS) |
+| 飞牛 · Intel / AMD | [amd64 FPK](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/fbneo-plus-1.7.0-linux-amd64.fpk) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/fbneo-plus-1.7.0-linux-amd64.fpk.sha256) |
+| 飞牛 · ARM64 | [arm64 FPK](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/fbneo-plus-1.7.0-linux-arm64.fpk) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/fbneo-plus-1.7.0-linux-arm64.fpk.sha256) |
+| Android 电视 / 投影仪 | [TV 助手 APK · 1060726](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-TV-1.6.7-1060726.apk) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/SHA256SUMS) |
+| Docker · 在线安装 | [双架构初始化小包](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-online.zip) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/Online-SHA256SUMS) |
+| Docker · 完整套件 | [amd64 ZIP](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-06265b7-amd64.zip) · [arm64 ZIP](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-06265b7-arm64.zip) | [SHA-256](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/Docker-SHA256SUMS) |
 
 升级前请存档、退出游戏和投屏，并备份存档与配置。飞牛用户在「应用中心」沿用原渠道升级，保留应用数据。已装 1.7.0 内测版不会收到同版本更新提示。
 
@@ -30,7 +30,7 @@
 
 ### 在线拉取
 
-[下载在线运行配置](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/compose.yaml) · [下载免填参数的 ZIP 下载器](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/compose-download.yaml) · [查看公开镜像](https://github.com/Alicace/fbneo-plus-releases/pkgs/container/100play)
+[下载在线运行配置](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/compose.yaml) · [下载免填参数的 ZIP 下载器](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/v1.7.0/compose-download.yaml) · [查看公开镜像](https://github.com/Alicace/fbneo-plus-releases/pkgs/container/100play)
 
 **只想先下载镜像**，在 Docker 中搜索或拉取 `ghcr.io/alicace/100play:1.7.0`。同一地址自动选择 AMD64 或 ARM64，也可用终端执行下面的命令。
 
