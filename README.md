@@ -24,11 +24,21 @@
 
 ## Docker 安装
 
-适用于运行 Linux 的 Intel、AMD 和 ARM64 设备。Docker 版使用本机账号，支持浏览器游玩和本地同屏。远程联机、NAS 投屏和 HDMI 直投请使用飞牛版。
+适用于运行 64 位 Linux 的 Intel、AMD 和 ARM 设备。Docker 版使用本机账号，支持浏览器游玩和本地同屏。远程联机、NAS 投屏和 HDMI 直投请使用飞牛版。
 
 **已有实例请先看[保留账号与存档升级](docs/Docker.md#已有安装如何升级)**。原目录、`.env`、`auth/`、`roms/` 和项目的 `state` 数据卷要一起保留。不要重新初始化或删除卷。
 
 ### 在线拉取
+
+[下载在线运行配置](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/compose.yaml) · [下载免填参数的 ZIP 下载器](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/compose-download.yaml) · [查看公开镜像](https://github.com/Alicace/fbneo-plus-releases/pkgs/container/100play)
+
+**只想先下载镜像**，在 Docker 中搜索或拉取 `ghcr.io/alicace/100play:1.7.0`。同一地址自动选择 AMD64 或 ARM64，也可用终端执行下面的命令。
+
+```sh
+docker pull ghcr.io/alicace/100play:1.7.0
+```
+
+**要启动并登录**，请先创建本机账号和 HTTPS 证书。初次安装没有默认密码。
 
 1. 下载并解压[初始化小包](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-online.zip)到新的非公开目录。需要 Docker Compose V2、Python 3 和支持 `req -addext` 的 OpenSSL。
 2. 在解压目录执行下面的命令。按提示输入 NAS 固定局域网 IPv4、所有者账号、可选普通成员和各自的密码。脚本会生成本机 HTTPS 证书和 `.env`。此步骤只做一次。
@@ -99,7 +109,7 @@ sudo docker compose ps
 <details>
 <summary><strong>无法访问 ghcr.io？展开复制自动下载 ZIP 的 Compose</strong></summary>
 
-**用 Docker 下载完整安装包**　新建一个空项目，把下面的配置贴到 Docker 的 Compose 编辑器，或直接使用 [compose-download.yaml](compose-download.yaml)。选择支持相对路径的项目目录，启动一次即可自动识别架构、下载、校验并解压。下载器只挂载 `./download`，无需访问 Docker 套接字。
+**粘贴 Compose 下载完整安装包**　新建一个空项目，把下面的配置贴到 Docker 的 Compose 编辑器，或直接使用 [compose-download.yaml](compose-download.yaml)。选择支持相对路径的项目目录，启动一次即可自动识别架构、下载、校验并解压。下载器只挂载 `./download`，无需访问 Docker 套接字。
 
 ```yaml
 services:

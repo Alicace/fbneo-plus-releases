@@ -13,6 +13,8 @@
 
 ## 在线安装
 
+镜像为 `ghcr.io/alicace/100play:1.7.0`。可以先执行 `docker pull ghcr.io/alicace/100play:1.7.0` 只下载镜像，首次启动前还需要运行初始化脚本。
+
 把压缩包解压到本机专用的非公开目录，在含有本文件的目录打开终端。需要 Docker、Compose V2、Python 3 和支持 `req -addext` 的 OpenSSL。核对安装包外部摘要后执行以下命令，每一步成功后再继续。
 
 ```sh
