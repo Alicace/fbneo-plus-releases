@@ -239,4 +239,4 @@ services:
 
 本仓库提供正式安装包、校验文件和使用说明。应用主体为闭源软件。第三方组件遵循各自许可，详见 [软件许可](LICENSE) 和 [第三方许可声明](THIRD_PARTY_LICENSES.txt)。
 
-[更新日志](CHANGELOG.md) · [版本信息](version.json) · [校验值](SHA256SUMS)
+[更新日志](CHANGELOG.md) · [版本信息](version.json) · [当前版本校验值](SHA256SUMS) · [历史版本校验值](checksums/)
