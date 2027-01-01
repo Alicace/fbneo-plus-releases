@@ -1,0 +1,45 @@
+x-ip: &ip "192.168.1.30"
+
+x-common: &common
+  image: ghcr.io/alicace/100play:web-1.7.0
+  environment:
+    FBNEO_LAN_IPV4: *ip
+  user: "10001:10001"
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  tmpfs: ["/tmp:size=128m,mode=1777,nosuid,nodev,noexec,uid=10001,gid=10001"]
+
+services:
+  setup:
+    <<: *common
+    entrypoint: ["/web", "setup"]
+    restart: "no"
+    healthcheck:
+      disable: true
+    ports:
+      - {host_ip: *ip, published: "18641", target: 18641}
+    volumes:
+      - state:/data
+      - auth:/run/fbneo-auth
+  play:
+    <<: *common
+    entrypoint: ["/web", "play"]
+    restart: unless-stopped
+    stop_grace_period: 30s
+    ports:
+      - {host_ip: *ip, published: "18640", target: 18640}
+    volumes:
+      - state:/data
+      - auth:/run/fbneo-auth:ro
+      - ./roms:/roms:ro
+    healthcheck:
+      test: ["CMD", "/web", "health"]
+      start_period: 15m
+      interval: 20s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  state:
+  auth:

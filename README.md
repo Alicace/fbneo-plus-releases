@@ -1,8 +1,8 @@
 ![100Play 全能模拟器 · 家庭游戏库](docs/100play.png)
 
-# 100Play 全能模拟器 · 飞牛 fnOS 版（AMD64 / ARM64）
+# 100Play 全能模拟器 · 飞牛 fnOS 与 Docker（AMD64 / ARM64）
 
-**[下载 v1.7.0](https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.7.0)** · [选择安装包](#下载与升级) · [电视与投影](#电视与投影) · [第一次玩](#第一次玩) · [更新日志](CHANGELOG.md)
+**[下载 v1.7.0](https://github.com/Alicace/fbneo-plus-releases/releases/tag/v1.7.0)** · **[Docker 安装](#docker-安装)** · [飞牛安装包](#下载与升级) · [电视与投影](#电视与投影) · [第一次玩](#第一次玩) · [更新日志](CHANGELOG.md)
 
 把自己的游戏放进 NAS，在电脑、手机或大屏上玩。100Play 原名 FBNeo Plus，飞牛安装包仍沿用 `fbneo-plus` 文件名。
 
@@ -10,7 +10,7 @@
 
 ## 下载与升级
 
-按 NAS 的处理器架构选择一个安装包。升级前请先存档、退出游戏和投屏，并备份存档与配置。
+飞牛用户按 NAS 的处理器架构选择一个 FPK。升级前请先存档、退出游戏和投屏，并备份存档与配置。
 
 | 飞牛 fnOS 设备 | 安装包 | 校验 |
 | --- | --- | --- |
@@ -22,6 +22,95 @@
 请在飞牛「应用中心」沿用原渠道升级，保留应用数据。已装 1.7.0 内测版的用户不会收到同版本更新提示。
 
 游戏与 BIOS 需自备。使用 FBNeo 时，请由管理员在「核心管理」中联网安装。
+
+## Docker 安装
+
+**NAS 新装推荐用 Compose，免 SSH。** 支持 Linux AMD64 和 ARM64，使用 Docker Compose V2，自动选择架构。已安装的用户请保留原项目和数据卷，按下方升级说明操作。
+
+1. 在 NAS 的 Docker 管理器里新建 Compose 项目，粘贴下方配置，或[下载 compose.yaml](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/main/compose.yaml)。把第一行的 `192.168.1.30` 改成 **NAS 的固定局域网 IPv4**，确认 18640、18641 端口空闲，再点部署。
+2. 打开 **setup 容器日志**，找最新的 `SETUP_CODE`。在同一局域网访问 `https://192.168.1.30:18641/`，地址换成上一步的 IP。首次使用自签名证书，请核对浏览器的 SHA-256 指纹与日志里的 `TLS_SHA256` 一致。
+3. 输入 16 位设置码，创建机主账号和密码。设置码 15 分钟有效，过期后看最新日志。成功后 **setup 自动退出**，等待 play 启动，再访问 **`https://192.168.1.30:18640/`** 登录。以后只用 18640。
+
+没有默认密码。仅在可信局域网内使用，勿公开设置码、日志或端口。
+
+已有游戏库可把 `./roms` 换为 NAS 上的游戏目录绝对路径，保留 `:/roms:ro`，并给容器用户 10001 读取权限。也可登录后上传游戏。
+
+```yaml
+x-ip: &ip "192.168.1.30"
+
+x-common: &common
+  image: ghcr.io/alicace/100play:web-1.7.0
+  environment:
+    FBNEO_LAN_IPV4: *ip
+  user: "10001:10001"
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  tmpfs: ["/tmp:size=128m,mode=1777,nosuid,nodev,noexec,uid=10001,gid=10001"]
+
+services:
+  setup:
+    <<: *common
+    entrypoint: ["/web", "setup"]
+    restart: "no"
+    healthcheck:
+      disable: true
+    ports:
+      - {host_ip: *ip, published: "18641", target: 18641}
+    volumes:
+      - state:/data
+      - auth:/run/fbneo-auth
+  play:
+    <<: *common
+    entrypoint: ["/web", "play"]
+    restart: unless-stopped
+    stop_grace_period: 30s
+    ports:
+      - {host_ip: *ip, published: "18640", target: 18640}
+    volumes:
+      - state:/data
+      - auth:/run/fbneo-auth:ro
+      - ./roms:/roms:ro
+    healthcheck:
+      test: ["CMD", "/web", "health"]
+      start_period: 15m
+      interval: 20s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  state:
+  auth:
+```
+
+### 其他拉取方式
+
+**命令行安装**　将上面的配置保存为 `compose.yaml`，改好 IP 后在同一目录执行，随后按第 2、3 步完成设置。
+
+```sh
+docker compose pull
+docker compose up -d
+docker compose logs setup
+```
+
+**只下载镜像**　可在 NAS 镜像管理器中填入 `ghcr.io/alicace/100play:web-1.7.0`，或执行下方命令。拉取只下载镜像，首次运行请使用上面的双服务配置。
+
+```sh
+docker pull ghcr.io/alicace/100play:web-1.7.0
+```
+
+**已有标准套件**　也可从 GHCR 取得与离线包相同的原版镜像。用套件的 Compose 启动前，按设备架构设置本地标签。以下以 AMD64 为例，ARM64 请把最后的 `amd64` 改为 `arm64`。
+
+```sh
+docker pull ghcr.io/alicace/100play:1.7.0-fdb0eb5
+docker tag ghcr.io/alicace/100play:1.7.0-fdb0eb5 100play:1.7.0-fdb0eb5-amd64
+```
+
+**离线安装**　NAS 无法访问 GHCR 时，用电脑下载对应架构的 ZIP，传到 NAS 解压。首次安装按包内 README 载入镜像、运行 `sudo python3 -I setup.py` 并启动服务。离线包沿用命令行初始化，不生成网页设置码。
+
+[下载 AMD64 离线包（Intel / AMD）](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-fdb0eb5-amd64.zip) · [下载 ARM64 离线包（aarch64）](https://github.com/Alicace/fbneo-plus-releases/releases/download/v1.7.0/100Play-Docker-1.7.0-fdb0eb5-arm64.zip) · [SHA-256 校验](https://raw.githubusercontent.com/Alicace/fbneo-plus-releases/main/SHA256SUMS)
+
+**升级与备份**　网页安装请保留项目名，停服后同时备份 `auth` 和 `state` 两个卷，另存游戏目录。自签名证书有效期一年，更换 IP 或证书前请备份，证书与私钥位于 `auth` 卷的 `tls.crt` 和 `tls.key`。不要清卷或重建机主。标准套件升级请按新 ZIP 内的「已有项目升级与回退」操作，保留原 `.env`、`auth/`、项目名和数据卷，不要用网页新装配置覆盖旧项目。硬件直通与宿主标识默认关闭，按需参阅套件说明。
 
 ## 电视与投影
 
@@ -68,7 +157,7 @@
 
 ## 第一次玩
 
-1. **添加游戏**　选择「添加游戏」，授权已有的飞牛游戏目录。也可用支持的电脑浏览器打开本地或 U 盘文件夹，直接读取游戏。
+1. **添加游戏**　选择「添加游戏」，飞牛版授权已有的游戏目录，Docker 版扫描已挂载的 /roms。也可用支持的电脑浏览器打开本地或 U 盘文件夹，直接读取游戏。
 2. **检查核心**　保留原来的 FC、GBA 等分类目录。遇到缺少核心或固件的提示，打开「核心管理」和「BIOS 与体检」查看对应项目。
 3. **选好画面显示在哪**　点「在手机玩」或在电脑浏览器启动，游戏会在当前设备运行。选「NAS 运行」时，计算交给 NAS，画面仍在当前手机或电脑显示。
 4. **切到电视**　在「TV 模式」下载 TV 助手，在大屏打开后核对指纹并配对。要投屏，请在游戏详情中选电视。想直接在大屏选游戏，打开 TV 助手的游戏库即可。
